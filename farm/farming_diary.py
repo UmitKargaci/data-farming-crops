@@ -5,6 +5,7 @@ and checked for ripeness.
 """
 
 from farm.corn import Corn
+from farm.rice import Rice
 
 
 print("\n\n📝 Day One: Corn")
