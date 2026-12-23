@@ -9,8 +9,13 @@ from farm.corn import Corn
 
 print("\n\n📝 Day One: Corn")
 
-# 1. Instantiate a corn crop
-pass  # YOUR CODE HERE
+corn = Corn()
+corn.water()
+print(f"The corn crop produced {corn.grains} grains")
+if corn.ripe():
+    print("The corn crop is ripe")
+else:
+    print("The corn crop is not ripe")
 
 # 2. Water the corn crop
 pass  # YOUR CODE HERE
